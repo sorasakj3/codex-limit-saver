@@ -1,0 +1,24 @@
+{
+  "name": "codex-limit-saver",
+  "version": "0.1.0",
+  "description": "Scan Codex habits and generate smaller, cheaper task prompts.",
+  "type": "module",
+  "bin": {
+    "codex-limit-saver": "./bin/codex-limit-saver.js"
+  },
+  "scripts": {
+    "start": "node ./bin/codex-limit-saver.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "codex",
+    "ai-coding",
+    "cli",
+    "token-saver",
+    "prompt"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

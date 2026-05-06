@@ -1,0 +1,5 @@
+node_modules/
+LIMIT_SAVER.md
+limit-saver.json
+.DS_Store
+coverage/
